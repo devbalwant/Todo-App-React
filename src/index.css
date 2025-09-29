@@ -1,0 +1,91 @@
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Space Grotesk", sans-serif;
+}
+
+nav {
+  background-color: #124170;
+  padding: 8px 40px;
+}
+
+nav h1 {
+  color: white;
+}
+
+.container {
+  padding: 40px;
+}
+form {
+  padding: 10px;
+  border: 1px solid rgb(92, 88, 88);
+  border-radius: 5px;
+}
+
+form input {
+  width: 100%;
+  margin: 20px 0px;
+  padding: 4px;
+  height: 35px;
+}
+
+form button {
+  background-color: #124170;
+  width: 100%;
+  height: 35px;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+form button:hover {
+  background-color: #0a3158;
+}
+
+.group-list {
+  list-style: none;
+  padding: 20px;
+  /* background-color: gray; */
+  margin-top: 20px;
+  border-radius: 5px;
+  border: 1px solid rgb(92, 88, 88);
+}
+.list-item {
+  background-color: #a2cbf4;
+  padding: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 5px 0px;
+}
+
+.list-item button {
+  border: none;
+  padding: 6px 12px;
+  margin: 0px 4px;
+  color: white;
+  border-radius: 5px;
+}
+
+.edit-btn:hover {
+  background-color: rgb(214, 164, 36);
+  cursor: pointer;
+}
+.del-btn:hover {
+  background-color: rgb(174, 13, 13);
+  cursor: pointer;
+}
+
+.edit-btn {
+  background-color: darkgoldenrod;
+}
+.del-btn {
+  background-color: darkred;
+}
+
+.list-item h2 {
+  margin: 10px 0px;
+}
